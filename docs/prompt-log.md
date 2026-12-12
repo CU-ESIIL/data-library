@@ -2,6 +2,25 @@
 
 This log records substantial agent-assisted changes to the ESIIL Data Library so future contributors can understand why changes were made.
 
+## 2026-12-12
+
+### EMODnet Chemistry beach litter access example
+
+- Agent/tool used: Codex
+- Purpose: Add a reproducible entry for an unauthenticated public European beach litter dataset.
+- Files changed:
+  - `docs/water/emodnet-beach-litter/emodnet-beach-litter.md`
+  - `docs/water/emodnet-beach-litter/emodnet-beach-litter-surveys.png`
+  - `docs/topic/water.md`
+  - `docs/tags.md`
+  - `docs/prompt-log.md`
+- Major decisions:
+  - Ask ERDDAP for a bounded country and date subset and filter to the CC BY 4.0 policy code.
+  - Include both R and Python. Count visits by location rather than summing category rows.
+  - Link to the contributing developer's archived replay and cite EMODnet's original dataset and DOI.
+- Unresolved TODOs:
+  - Verify the link on the deployed site after maintainer review.
+
 ## 2026-08-25
 
 ### ECOSTRESS discoverability fix
